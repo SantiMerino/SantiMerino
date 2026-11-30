@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "login": "SantiMerino",
   "contributions": {
     "total": 2442,
     "restricted": 0,
-    "currentStreak": 139,
+    "currentStreak": 0,
     "longestStreak": 139
   },
   "mergedPRs": 154,
   "repositories": {
     "total": 50,
-    "private": 34
+    "private": 35
   },
   "followers": 6,
   "languages": [
