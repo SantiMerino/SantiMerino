@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "login": "SantiMerino",
   "contributions": {
     "total": 2447,
     "restricted": 0,
-    "currentStreak": 2,
+    "currentStreak": 0,
     "longestStreak": 139
   },
   "mergedPRs": 155,
