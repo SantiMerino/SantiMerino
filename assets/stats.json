@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "login": "SantiMerino",
   "contributions": {
-    "total": 2447,
+    "total": 2469,
     "restricted": 0,
-    "currentStreak": 0,
+    "currentStreak": 2,
     "longestStreak": 139
   },
-  "mergedPRs": 155,
+  "mergedPRs": 157,
   "repositories": {
     "total": 50,
     "private": 34
@@ -16,31 +16,31 @@
   "languages": [
     {
       "name": "HTML",
-      "share": 63.77
+      "share": 63.67
     },
     {
       "name": "TypeScript",
-      "share": 17.46
+      "share": 17.41
     },
     {
       "name": "Jupyter Notebook",
-      "share": 8.11
+      "share": 8.08
     },
     {
       "name": "JavaScript",
-      "share": 5.2
+      "share": 5.21
     },
     {
       "name": "Python",
-      "share": 3.54
+      "share": 3.53
     },
     {
       "name": "CSS",
-      "share": 0.72
+      "share": 0.73
     },
     {
       "name": "Other",
-      "share": 1.2
+      "share": 1.38
     }
   ]
 }
