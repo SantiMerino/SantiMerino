@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "login": "SantiMerino",
   "contributions": {
-    "total": 2486,
+    "total": 2532,
     "restricted": 0,
-    "currentStreak": 6,
+    "currentStreak": 7,
     "longestStreak": 139
   },
-  "mergedPRs": 160,
+  "mergedPRs": 167,
   "repositories": {
     "total": 50,
     "private": 34
@@ -16,11 +16,11 @@
   "languages": [
     {
       "name": "HTML",
-      "share": 63.67
+      "share": 63.65
     },
     {
       "name": "TypeScript",
-      "share": 17.41
+      "share": 17.42
     },
     {
       "name": "Jupyter Notebook",
